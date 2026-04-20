@@ -1,0 +1,31 @@
+# 编辑器通用配置文件
+# 适用于 VS Code / WebStorm / IDEA 等所有主流编辑器
+
+root = true
+
+# 所有文件通用
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 4
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# JSON、Markdown 等
+[{*.json,*.md,*.yml,*.yaml}]
+indent_size = 2
+trim_trailing_whitespace = false
+
+# Windows 批处理
+[{*.bat,*.cmd}]
+end_of_line = crlf
+
+# Python（如后续需要）
+[*.py]
+indent_style = space
+indent_size = 4
+
+# Makefile
+[Makefile]
+indent_style = tab
